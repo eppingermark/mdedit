@@ -1,0 +1,19 @@
+api_files:
+  path: /api/files
+  controller: App\Controller\FileController::list
+  methods: [GET]
+
+api_file_read:
+  path: /api/file
+  controller: App\Controller\FileController::read
+  methods: [GET]
+
+api_file_save:
+  path: /api/file
+  controller: App\Controller\FileController::save
+  methods: [POST]
+
+api_file_delete:
+  path: /api/file
+  controller: App\Controller\FileController::delete
+  methods: [DELETE]
